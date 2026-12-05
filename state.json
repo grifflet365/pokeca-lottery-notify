@@ -65,7 +65,7 @@
   },
   "0ba67fbe44b6290e": {
    "first_seen": "2026-12-02T19:42+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "ポケモンカード メガブレイブ",
    "reminded": false,
@@ -182,7 +182,7 @@
   },
   "1a58d92b294d45b5": {
    "first_seen": "2026-12-03T23:58+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -218,7 +218,7 @@
   },
   "1de1c821cf2939c8": {
    "first_seen": "2026-12-05T03:56+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "ポケモンカード151",
    "reminded": false,
@@ -279,9 +279,18 @@
    "shop": "キデイランド 二子玉川店",
    "tier": "C"
   },
+  "218b249fd21733d7": {
+   "first_seen": "2026-12-05T11:23+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
+   "notified": true,
+   "product": "ポケモンカード ハドウシーカー、ポケモンカード ストームエメラルダ、ポケモンカード ムニキスゼロ、ポケモンカード スターターセットex各種（イーブイex、ゾロア＆ゾロアークex、ニャオハ＆マスカーニャex）、ポケモンカード スペシャルデッキセットMEGA メガオーダイル・メガカイリュー・メガゲンガー",
+   "reminded": false,
+   "shop": "キデイランド ららぽーと富士見店",
+   "tier": "B"
+  },
   "233a743623addc45": {
    "first_seen": "2026-12-03T23:58+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -335,7 +344,7 @@
   },
   "2d04866adf5ca13b": {
    "first_seen": "2026-12-01T06:13+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "ポケモンカード 30th CELEBRATION BOX、ポケモンカード ハドウシーカー",
    "reminded": false,
@@ -461,7 +470,7 @@
   },
   "43b81c2c339cc28c": {
    "first_seen": "2026-11-13T18:25+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "「Pokémon Team Masters」の抽選結果発表の延期および参加規約同意期間について",
    "reminded": false,
@@ -542,7 +551,7 @@
   },
   "49f2315d7e00a1a3": {
    "first_seen": "2026-12-04T17:55+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -560,7 +569,7 @@
   },
   "4b78f100a6aa6b46": {
    "first_seen": "2026-12-03T23:58+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": false,
    "product": "スタートデッキEX ルフィ＆エース",
    "reminded": false,
@@ -605,7 +614,7 @@
   },
   "543ba108a903aa89": {
    "first_seen": "2026-11-27T06:24+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": false,
    "product": "ブラックボルト",
    "reminded": false,
@@ -695,7 +704,7 @@
   },
   "636fa838bb6c5dba": {
    "first_seen": "2026-12-04T17:55+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -893,7 +902,7 @@
   },
   "8004af41a906fa7d": {
    "first_seen": "2026-12-01T06:13+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -1045,7 +1054,7 @@
   },
   "9226721ed05f889f": {
    "first_seen": "2026-12-04T17:55+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -1081,7 +1090,7 @@
   },
   "970b588e900ca706": {
    "first_seen": "2026-11-25T23:09+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "ポケモンカード福袋",
    "reminded": false,
@@ -1108,7 +1117,7 @@
   },
   "9d237f22723e8006": {
    "first_seen": "2026-12-04T17:55+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "ポケモンカード 30th CELEBRATION カードセット各種、ポケモンカード ハドウシーカー",
    "reminded": false,
@@ -1117,7 +1126,7 @@
   },
   "9d81e1144247a962": {
    "first_seen": "2026-12-04T17:55+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": false,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -1405,7 +1414,7 @@
   },
   "b30d5fb555e5b1aa": {
    "first_seen": "2026-12-03T23:58+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": false,
    "product": "ポケモンカードゲーム スカーレット＆バイオレット デッキビルドBOX ステラミラクル",
    "reminded": false,
@@ -1423,7 +1432,7 @@
   },
   "b5ceec3ad99fd813": {
    "first_seen": "2026-12-02T19:42+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "ポケモンカード、ワンピースカード、ドラゴンボールフュージョンワールド、ベイブレード、たまごっち各種",
    "reminded": false,
@@ -1441,7 +1450,7 @@
   },
   "b72761aa01c17f6d": {
    "first_seen": "2026-11-30T01:53+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -1576,7 +1585,7 @@
   },
   "cad1cf64b0b4d229": {
    "first_seen": "2026-12-04T17:55+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": false,
    "product": "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
    "reminded": false,
@@ -1603,7 +1612,7 @@
   },
   "cc6fe5790ccb3ec8": {
    "first_seen": "2026-11-25T02:29+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": false,
    "product": "30th CELEBRATION カードセット9種",
    "reminded": false,
@@ -1612,7 +1621,7 @@
   },
   "cc9943fe6174d705": {
    "first_seen": "2026-11-30T16:56+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "ポケモンカード ムニキスゼロ、ポケモンカード ハドウシーカー、ポケモンカード ニンジャスピナー、ポケモンカード ストームエメラルダ",
    "reminded": false,
@@ -1791,7 +1800,7 @@
   },
   "db97ff3aaaeb13e1": {
    "first_seen": "2026-10-26T21:48+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "notified": true,
    "product": "ポケモンカード ハドウシーカー",
    "reminded": false,
@@ -1872,7 +1881,7 @@
   },
   "e265a7c8d82b915f": {
    "first_seen": "2026-10-01T23:14+09:00",
-   "last_seen": "2026-12-05T03:56+09:00",
+   "last_seen": "2026-12-05T11:23+09:00",
    "product": "ポケモンカード、ワンピースカード、ドラゴンボールフュージョンワールド新弾各種",
    "reminded": false,
    "shop": "ノジマオンライン",
@@ -2104,5 +2113,5 @@
    "tier": "A"
   }
  },
- "last_digest": "2026-12-04"
+ "last_digest": "2026-12-05"
 }
