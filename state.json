@@ -92,7 +92,7 @@
   },
   "1a58d92b294d45b5": {
    "first_seen": "2026-12-03T23:58+09:00",
-   "last_seen": "2026-12-13T10:56+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -254,7 +254,7 @@
   },
   "3b2bb5d21ef35a00": {
    "first_seen": "2026-12-09T03:05+09:00",
-   "last_seen": "2026-12-13T10:56+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
    "notified": true,
    "product": "ポケモンカード 30th CELEBRATION BOX、ポケモンカード 30th CELEBRATION カードセット各種、ポケモンカード ハドウシーカー、ポケモンカード ストームエメラルダ、ポケモンカード ニンジャスピナー、ポケモンカード ムニキスゼロ、ポケモンカード スペシャルデッキセットMEGA メガオーダイル・メガカイリュー・メガゲンガー",
    "reminded": true,
@@ -317,7 +317,7 @@
   },
   "43b81c2c339cc28c": {
    "first_seen": "2026-11-13T18:25+09:00",
-   "last_seen": "2026-12-13T10:56+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
    "notified": true,
    "product": "「Pokémon Team Masters」の抽選結果発表の延期および参加規約同意期間について",
    "reminded": false,
@@ -371,7 +371,7 @@
   },
   "49804aa558cdd66e": {
    "first_seen": "2026-12-09T03:05+09:00",
-   "last_seen": "2026-12-13T10:56+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
    "notified": false,
    "product": "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
    "reminded": false,
@@ -703,7 +703,7 @@
   },
   "8982b3907924f865": {
    "first_seen": "2026-12-12T02:58+09:00",
-   "last_seen": "2026-12-13T10:56+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
    "notified": true,
    "product": "ストームエメラルダ",
    "reminded": false,
@@ -755,6 +755,15 @@
    "shop": "ポケモンセンターオンライン",
    "tier": "A"
   },
+  "91b7a137c6fbf6aa": {
+   "first_seen": "2026-12-14T00:52+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
+   "notified": false,
+   "product": "ホワイトフレア",
+   "reminded": false,
+   "shop": "TSUTAYA 松戸店",
+   "tier": "C"
+  },
   "9226721ed05f889f": {
    "first_seen": "2026-12-04T17:55+09:00",
    "last_seen": "2026-12-08T13:56+09:00",
@@ -775,7 +784,7 @@
   },
   "970b588e900ca706": {
    "first_seen": "2026-11-25T23:09+09:00",
-   "last_seen": "2026-12-13T10:56+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
    "notified": true,
    "product": "ポケモンカード福袋",
    "reminded": false,
@@ -955,7 +964,7 @@
   },
   "b0a5db39c04a8e1a": {
    "first_seen": "2026-12-08T00:02+09:00",
-   "last_seen": "2026-12-13T10:56+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
    "notified": true,
    "product": "ブラックボルト",
    "reminded": true,
@@ -991,7 +1000,7 @@
   },
   "b5ceec3ad99fd813": {
    "first_seen": "2026-12-02T19:42+09:00",
-   "last_seen": "2026-12-13T10:56+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
    "notified": true,
    "product": "ポケモンカード、ワンピースカード、ドラゴンボールフュージョンワールド、ベイブレード、たまごっち各種",
    "reminded": false,
@@ -1061,6 +1070,15 @@
    "shop": "竜星のPAO",
    "tier": "A"
   },
+  "bd87bf5e75ff7bc4": {
+   "first_seen": "2026-12-14T00:52+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
+   "notified": false,
+   "product": "30th CELEBRATION BOX",
+   "reminded": false,
+   "shop": "レッドゾーン池袋店",
+   "tier": "C"
+  },
   "c3d89e59a8a08bc5": {
    "first_seen": "2026-10-24T03:14+09:00",
    "last_seen": "2026-11-25T11:16+09:00",
@@ -1108,7 +1126,7 @@
   },
   "cc6fe5790ccb3ec8": {
    "first_seen": "2026-11-25T02:29+09:00",
-   "last_seen": "2026-12-13T10:56+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
    "notified": false,
    "product": "30th CELEBRATION カードセット9種",
    "reminded": false,
@@ -1117,7 +1135,7 @@
   },
   "cc9943fe6174d705": {
    "first_seen": "2026-11-30T16:56+09:00",
-   "last_seen": "2026-12-13T10:56+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
    "notified": true,
    "product": "ポケモンカード ムニキスゼロ、ポケモンカード ハドウシーカー、ポケモンカード ニンジャスピナー、ポケモンカード ストームエメラルダ",
    "reminded": false,
@@ -1251,7 +1269,7 @@
   },
   "db97ff3aaaeb13e1": {
    "first_seen": "2026-10-26T21:48+09:00",
-   "last_seen": "2026-12-13T10:56+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
    "notified": true,
    "product": "ポケモンカード ハドウシーカー",
    "reminded": false,
@@ -1314,7 +1332,7 @@
   },
   "e265a7c8d82b915f": {
    "first_seen": "2026-10-01T23:14+09:00",
-   "last_seen": "2026-12-13T10:56+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
    "product": "ポケモンカード、ワンピースカード、ドラゴンボールフュージョンワールド新弾各種",
    "reminded": false,
    "shop": "ノジマオンライン",
@@ -1322,7 +1340,7 @@
   },
   "e35a96636e942c52": {
    "first_seen": "2026-12-11T10:25+09:00",
-   "last_seen": "2026-12-13T10:56+09:00",
+   "last_seen": "2026-12-14T00:52+09:00",
    "notified": true,
    "product": "テラスタルフェスex",
    "reminded": false,
@@ -1481,15 +1499,6 @@
    "reminded": false,
    "shop": "カードボックス 船橋駅前店",
    "tier": "B"
-  },
-  "fba6ab2bf7e4fd8d": {
-   "first_seen": "2026-11-12T02:50+09:00",
-   "last_seen": "2026-11-13T18:25+09:00",
-   "notified": true,
-   "product": "ポケモンカード メガブレイブ、ポケモンカード メガシンフォニア",
-   "reminded": true,
-   "shop": "ドラゴンスター通販",
-   "tier": "A"
   },
   "fdc96ab00f9a36cb": {
    "first_seen": "2026-11-13T03:09+09:00",
