@@ -10,6 +10,15 @@
    "shop": "イトーヨーカドー",
    "tier": "A"
   },
+  "044d75cf445dee86": {
+   "first_seen": "2026-12-14T15:19+09:00",
+   "last_seen": "2026-12-14T15:19+09:00",
+   "notified": false,
+   "product": "スタートデッキ100",
+   "reminded": false,
+   "shop": "ブックオフ ららぽーとTOKYO-BAY",
+   "tier": "C"
+  },
   "075263cad55e2d27": {
    "first_seen": "2026-10-05T00:17+09:00",
    "last_seen": "2026-12-01T19:42+09:00",
@@ -92,7 +101,7 @@
   },
   "1a58d92b294d45b5": {
    "first_seen": "2026-12-03T23:58+09:00",
-   "last_seen": "2026-12-14T00:52+09:00",
+   "last_seen": "2026-12-14T15:19+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -254,7 +263,7 @@
   },
   "3b2bb5d21ef35a00": {
    "first_seen": "2026-12-09T03:05+09:00",
-   "last_seen": "2026-12-14T00:52+09:00",
+   "last_seen": "2026-12-14T15:19+09:00",
    "notified": true,
    "product": "ポケモンカード 30th CELEBRATION BOX、ポケモンカード 30th CELEBRATION カードセット各種、ポケモンカード ハドウシーカー、ポケモンカード ストームエメラルダ、ポケモンカード ニンジャスピナー、ポケモンカード ムニキスゼロ、ポケモンカード スペシャルデッキセットMEGA メガオーダイル・メガカイリュー・メガゲンガー",
    "reminded": true,
@@ -317,7 +326,7 @@
   },
   "43b81c2c339cc28c": {
    "first_seen": "2026-11-13T18:25+09:00",
-   "last_seen": "2026-12-14T00:52+09:00",
+   "last_seen": "2026-12-14T15:19+09:00",
    "notified": true,
    "product": "「Pokémon Team Masters」の抽選結果発表の延期および参加規約同意期間について",
    "reminded": false,
@@ -371,7 +380,7 @@
   },
   "49804aa558cdd66e": {
    "first_seen": "2026-12-09T03:05+09:00",
-   "last_seen": "2026-12-14T00:52+09:00",
+   "last_seen": "2026-12-14T15:19+09:00",
    "notified": false,
    "product": "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
    "reminded": false,
@@ -467,6 +476,15 @@
    "reminded": false,
    "shop": "TSUTAYA 府中駅前",
    "tier": "C"
+  },
+  "5a866aa5b4349d6b": {
+   "first_seen": "2026-12-14T15:19+09:00",
+   "last_seen": "2026-12-14T15:19+09:00",
+   "notified": true,
+   "product": "ポケモンカード 30th CELEBRATION BOX、ポケモンカード スペシャルデッキセットMEGA メガオーダイル・メガカイリュー・メガゲンガー",
+   "reminded": false,
+   "shop": "イオンスタイルオンライン",
+   "tier": "B"
   },
   "5e992ce27329c59e": {
    "first_seen": "2026-11-25T23:09+09:00",
@@ -757,7 +775,7 @@
   },
   "91b7a137c6fbf6aa": {
    "first_seen": "2026-12-14T00:52+09:00",
-   "last_seen": "2026-12-14T00:52+09:00",
+   "last_seen": "2026-12-14T15:19+09:00",
    "notified": false,
    "product": "ホワイトフレア",
    "reminded": false,
@@ -784,7 +802,7 @@
   },
   "970b588e900ca706": {
    "first_seen": "2026-11-25T23:09+09:00",
-   "last_seen": "2026-12-14T00:52+09:00",
+   "last_seen": "2026-12-14T15:19+09:00",
    "notified": true,
    "product": "ポケモンカード福袋",
    "reminded": false,
@@ -1000,7 +1018,7 @@
   },
   "b5ceec3ad99fd813": {
    "first_seen": "2026-12-02T19:42+09:00",
-   "last_seen": "2026-12-14T00:52+09:00",
+   "last_seen": "2026-12-14T15:19+09:00",
    "notified": true,
    "product": "ポケモンカード、ワンピースカード、ドラゴンボールフュージョンワールド、ベイブレード、たまごっち各種",
    "reminded": false,
@@ -1072,7 +1090,7 @@
   },
   "bd87bf5e75ff7bc4": {
    "first_seen": "2026-12-14T00:52+09:00",
-   "last_seen": "2026-12-14T00:52+09:00",
+   "last_seen": "2026-12-14T15:19+09:00",
    "notified": false,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -1135,7 +1153,7 @@
   },
   "cc9943fe6174d705": {
    "first_seen": "2026-11-30T16:56+09:00",
-   "last_seen": "2026-12-14T00:52+09:00",
+   "last_seen": "2026-12-14T15:19+09:00",
    "notified": true,
    "product": "ポケモンカード ムニキスゼロ、ポケモンカード ハドウシーカー、ポケモンカード ニンジャスピナー、ポケモンカード ストームエメラルダ",
    "reminded": false,
@@ -1269,7 +1287,7 @@
   },
   "db97ff3aaaeb13e1": {
    "first_seen": "2026-10-26T21:48+09:00",
-   "last_seen": "2026-12-14T00:52+09:00",
+   "last_seen": "2026-12-14T15:19+09:00",
    "notified": true,
    "product": "ポケモンカード ハドウシーカー",
    "reminded": false,
@@ -1332,7 +1350,7 @@
   },
   "e265a7c8d82b915f": {
    "first_seen": "2026-10-01T23:14+09:00",
-   "last_seen": "2026-12-14T00:52+09:00",
+   "last_seen": "2026-12-14T15:19+09:00",
    "product": "ポケモンカード、ワンピースカード、ドラゴンボールフュージョンワールド新弾各種",
    "reminded": false,
    "shop": "ノジマオンライン",
@@ -1340,7 +1358,7 @@
   },
   "e35a96636e942c52": {
    "first_seen": "2026-12-11T10:25+09:00",
-   "last_seen": "2026-12-14T00:52+09:00",
+   "last_seen": "2026-12-14T15:19+09:00",
    "notified": true,
    "product": "テラスタルフェスex",
    "reminded": false,
@@ -1537,5 +1555,5 @@
    "tier": "A"
   }
  },
- "last_digest": "2026-12-13"
+ "last_digest": "2026-12-14"
 }
