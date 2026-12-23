@@ -12,7 +12,7 @@
   },
   "06900d14fa958e6b": {
    "first_seen": "2026-12-17T00:16+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -38,8 +38,8 @@
   },
   "0b5aac333952acff": {
    "first_seen": "2026-12-22T15:32+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
-   "notified": false,
+   "last_seen": "2026-12-23T11:08+09:00",
+   "notified": true,
    "product": "ポケモンカード 30th CELEBRATION BOX",
    "reminded": false,
    "shop": "ビックカメラ 広島駅前店",
@@ -191,7 +191,7 @@
   },
   "33daa62d4bb5f248": {
    "first_seen": "2026-12-23T00:46+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": true,
@@ -281,7 +281,7 @@
   },
   "43b81c2c339cc28c": {
    "first_seen": "2026-11-13T18:25+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "「Pokémon Team Masters」の抽選結果発表の延期および参加規約同意期間について",
    "reminded": false,
@@ -360,6 +360,15 @@
    "shop": "フルコンプ 一部店舗",
    "tier": "B"
   },
+  "4ae781f961d84837": {
+   "first_seen": "2026-12-23T11:08+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
+   "notified": true,
+   "product": "ポケモンカード ストームエメラルダ",
+   "reminded": false,
+   "shop": "イオンスタイルオンライン",
+   "tier": "B"
+  },
   "4b78f100a6aa6b46": {
    "first_seen": "2026-12-03T23:58+09:00",
    "last_seen": "2026-12-08T13:56+09:00",
@@ -389,7 +398,7 @@
   },
   "50ad9c1026b0804b": {
    "first_seen": "2026-12-23T00:46+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": true,
@@ -416,7 +425,7 @@
   },
   "545c7cbbcc101743": {
    "first_seen": "2026-12-23T06:23+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": false,
    "product": "インフェルノX",
    "reminded": false,
@@ -560,7 +569,7 @@
   },
   "78aaa1c0de4f3f03": {
    "first_seen": "2026-12-20T23:21+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "ポケモンカード 30th CELEBRATION BOX",
    "reminded": false,
@@ -587,7 +596,7 @@
   },
   "7fa858f01711e4d3": {
    "first_seen": "2026-12-17T21:50+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "黒炎の支配者",
    "reminded": true,
@@ -703,7 +712,7 @@
   },
   "8f6b74af6c2cf4f1": {
    "first_seen": "2026-12-17T00:16+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": false,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -811,7 +820,7 @@
   },
   "a4941071346ee43c": {
    "first_seen": "2026-12-23T00:46+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": false,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -928,7 +937,7 @@
   },
   "b5ceec3ad99fd813": {
    "first_seen": "2026-12-02T19:42+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "ポケモンカード、ワンピースカード、ドラゴンボールフュージョンワールド、ベイブレード、たまごっち各種",
    "reminded": false,
@@ -973,7 +982,7 @@
   },
   "bb521af22d85da36": {
    "first_seen": "2026-12-23T00:46+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": true,
@@ -991,7 +1000,7 @@
   },
   "bd87bf5e75ff7bc4": {
    "first_seen": "2026-12-14T00:52+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": false,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -1027,7 +1036,7 @@
   },
   "c44e7835d5c34d70": {
    "first_seen": "2026-12-19T03:45+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "2027 新春 ポケカ福袋",
    "reminded": false,
@@ -1054,7 +1063,7 @@
   },
   "c7948fe44411ff84": {
    "first_seen": "2026-12-23T00:46+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": true,
@@ -1099,7 +1108,7 @@
   },
   "cc9943fe6174d705": {
    "first_seen": "2026-11-30T16:56+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "ポケモンカード ムニキスゼロ、ポケモンカード ハドウシーカー、ポケモンカード ニンジャスピナー、ポケモンカード ストームエメラルダ",
    "reminded": false,
@@ -1125,7 +1134,7 @@
   },
   "d35a8cce58b196e1": {
    "first_seen": "2026-12-23T00:46+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -1197,7 +1206,7 @@
   },
   "db97ff3aaaeb13e1": {
    "first_seen": "2026-10-26T21:48+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "ポケモンカード ハドウシーカー",
    "reminded": false,
@@ -1206,7 +1215,7 @@
   },
   "dcbe9ef53d855acf": {
    "first_seen": "2026-12-23T00:46+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": false,
    "product": "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
    "reminded": false,
@@ -1251,7 +1260,7 @@
   },
   "e031078677afe6b7": {
    "first_seen": "2026-12-23T00:46+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": true,
@@ -1260,7 +1269,7 @@
   },
   "e265a7c8d82b915f": {
    "first_seen": "2026-10-01T23:14+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "product": "ポケモンカード、ワンピースカード、ドラゴンボールフュージョンワールド新弾各種",
    "reminded": false,
    "shop": "ノジマオンライン",
@@ -1277,8 +1286,8 @@
   },
   "e4e585ff20c1fa66": {
    "first_seen": "2026-12-22T15:32+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
-   "notified": false,
+   "last_seen": "2026-12-23T11:08+09:00",
+   "notified": true,
    "product": "ポケモンカード 30th CELEBRATION BOX",
    "reminded": false,
    "shop": "ジラフル各店",
@@ -1295,7 +1304,7 @@
   },
   "e56490f2a81fcec4": {
    "first_seen": "2026-12-23T00:46+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": false,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -1403,7 +1412,7 @@
   },
   "f5160ef1d1cd90df": {
    "first_seen": "2026-12-21T14:17+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "ポケモンカードゲーム 30th CELEBRATION カードセット 9種セット",
    "reminded": false,
@@ -1439,7 +1448,7 @@
   },
   "ff5e7ca50a1e82a5": {
    "first_seen": "2026-12-23T00:46+09:00",
-   "last_seen": "2026-12-23T06:23+09:00",
+   "last_seen": "2026-12-23T11:08+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -1456,5 +1465,5 @@
    "tier": "A"
   }
  },
- "last_digest": "2026-12-22"
+ "last_digest": "2026-12-23"
 }
