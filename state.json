@@ -1,5 +1,7 @@
 {
- "broken_sources": [],
+ "broken_sources": [
+  "入荷Now"
+ ],
  "items": {
   "00eba8b7599bb17d": {
    "first_seen": "2026-12-23T20:21+09:00",
@@ -236,7 +238,7 @@
   },
   "43b81c2c339cc28c": {
    "first_seen": "2026-11-13T18:25+09:00",
-   "last_seen": "2026-12-26T21:50+09:00",
+   "last_seen": "2026-12-27T03:46+09:00",
    "notified": true,
    "product": "「Pokémon Team Masters」の抽選結果発表の延期および参加規約同意期間について",
    "reminded": false,
@@ -263,7 +265,7 @@
   },
   "48563d1986c162f6": {
    "first_seen": "2026-12-24T09:10+09:00",
-   "last_seen": "2026-12-26T21:50+09:00",
+   "last_seen": "2026-12-27T03:46+09:00",
    "notified": false,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -362,7 +364,7 @@
   },
   "545c7cbbcc101743": {
    "first_seen": "2026-12-23T06:23+09:00",
-   "last_seen": "2026-12-26T21:50+09:00",
+   "last_seen": "2026-12-27T03:46+09:00",
    "notified": false,
    "product": "インフェルノX",
    "reminded": false,
@@ -766,7 +768,7 @@
   },
   "a71173fdf6239784": {
    "first_seen": "2026-12-24T03:56+09:00",
-   "last_seen": "2026-12-26T21:50+09:00",
+   "last_seen": "2026-12-27T03:46+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -1009,7 +1011,7 @@
   },
   "cbef142fee26f1a3": {
    "first_seen": "2026-12-24T17:41+09:00",
-   "last_seen": "2026-12-26T21:50+09:00",
+   "last_seen": "2026-12-27T03:46+09:00",
    "notified": true,
    "product": "ロストアビス",
    "reminded": false,
@@ -1044,7 +1046,7 @@
   },
   "d35a8cce58b196e1": {
    "first_seen": "2026-12-23T00:46+09:00",
-   "last_seen": "2026-12-26T21:50+09:00",
+   "last_seen": "2026-12-27T03:46+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -1169,7 +1171,7 @@
   },
   "e56490f2a81fcec4": {
    "first_seen": "2026-12-23T00:46+09:00",
-   "last_seen": "2026-12-26T21:50+09:00",
+   "last_seen": "2026-12-27T03:46+09:00",
    "notified": false,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -1304,10 +1306,10 @@
   },
   "ff5e7ca50a1e82a5": {
    "first_seen": "2026-12-23T00:46+09:00",
-   "last_seen": "2026-12-26T21:50+09:00",
+   "last_seen": "2026-12-27T03:46+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
-   "reminded": false,
+   "reminded": true,
    "shop": "福福トレカ 通販店",
    "tier": "A"
   }
