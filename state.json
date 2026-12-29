@@ -1,5 +1,7 @@
 {
- "broken_sources": [],
+ "broken_sources": [
+  "入荷Now"
+ ],
  "items": {
   "00eba8b7599bb17d": {
    "first_seen": "2026-12-23T20:21+09:00",
@@ -74,7 +76,7 @@
   },
   "0bae9582f01d2cf5": {
    "first_seen": "2026-12-30T02:52+09:00",
-   "last_seen": "2026-12-30T02:52+09:00",
+   "last_seen": "2026-12-30T08:26+09:00",
    "notified": true,
    "product": "ムニキスゼロ",
    "reminded": false,
@@ -227,7 +229,7 @@
   },
   "43b81c2c339cc28c": {
    "first_seen": "2026-11-13T18:25+09:00",
-   "last_seen": "2026-12-30T02:52+09:00",
+   "last_seen": "2026-12-30T08:26+09:00",
    "notified": true,
    "product": "「Pokémon Team Masters」の抽選結果発表の延期および参加規約同意期間について",
    "reminded": false,
@@ -380,7 +382,7 @@
   },
   "5ae5c43323c91c72": {
    "first_seen": "2026-12-30T02:52+09:00",
-   "last_seen": "2026-12-30T02:52+09:00",
+   "last_seen": "2026-12-30T08:26+09:00",
    "notified": true,
    "product": "ハドウシーカー",
    "reminded": false,
@@ -757,7 +759,7 @@
   },
   "af5f77926a5a0c9b": {
    "first_seen": "2026-12-30T02:52+09:00",
-   "last_seen": "2026-12-30T02:52+09:00",
+   "last_seen": "2026-12-30T08:26+09:00",
    "notified": true,
    "product": "ストームエメラルダ",
    "reminded": false,
@@ -919,7 +921,7 @@
   },
   "c9efb44e6639d6c8": {
    "first_seen": "2026-12-30T02:52+09:00",
-   "last_seen": "2026-12-30T02:52+09:00",
+   "last_seen": "2026-12-30T08:26+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -946,7 +948,7 @@
   },
   "cbef142fee26f1a3": {
    "first_seen": "2026-12-24T17:41+09:00",
-   "last_seen": "2026-12-30T02:52+09:00",
+   "last_seen": "2026-12-30T08:26+09:00",
    "notified": true,
    "product": "ロストアビス",
    "reminded": false,
@@ -973,7 +975,7 @@
   },
   "d35a8cce58b196e1": {
    "first_seen": "2026-12-23T00:46+09:00",
-   "last_seen": "2026-12-30T02:52+09:00",
+   "last_seen": "2026-12-30T08:26+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -1009,7 +1011,7 @@
   },
   "dc5dcb4e53957653": {
    "first_seen": "2026-12-30T02:52+09:00",
-   "last_seen": "2026-12-30T02:52+09:00",
+   "last_seen": "2026-12-30T08:26+09:00",
    "notified": true,
    "product": "テラスタルフェスex",
    "reminded": false,
@@ -1223,5 +1225,5 @@
    "tier": "A"
   }
  },
- "last_digest": "2026-12-29"
+ "last_digest": "2026-12-30"
 }
