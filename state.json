@@ -1,5 +1,7 @@
 {
- "broken_sources": [],
+ "broken_sources": [
+  "入荷Now"
+ ],
  "items": {
   "00eba8b7599bb17d": {
    "first_seen": "2026-12-23T20:21+09:00",
@@ -39,7 +41,7 @@
   },
   "06dd958c55974018": {
    "first_seen": "2026-12-31T21:08+09:00",
-   "last_seen": "2027-01-02T11:36+09:00",
+   "last_seen": "2027-01-02T20:17+09:00",
    "notified": true,
    "product": "ストームエメラルダ",
    "reminded": false,
@@ -75,7 +77,7 @@
   },
   "0bae9582f01d2cf5": {
    "first_seen": "2026-12-30T02:52+09:00",
-   "last_seen": "2027-01-02T11:36+09:00",
+   "last_seen": "2027-01-02T20:17+09:00",
    "notified": true,
    "product": "ムニキスゼロ",
    "reminded": false,
@@ -210,7 +212,7 @@
   },
   "43b81c2c339cc28c": {
    "first_seen": "2026-11-13T18:25+09:00",
-   "last_seen": "2027-01-02T11:36+09:00",
+   "last_seen": "2027-01-02T20:17+09:00",
    "notified": true,
    "product": "「Pokémon Team Masters」の抽選結果発表の延期および参加規約同意期間について",
    "reminded": false,
@@ -363,7 +365,7 @@
   },
   "5ae5c43323c91c72": {
    "first_seen": "2026-12-30T02:52+09:00",
-   "last_seen": "2027-01-02T11:36+09:00",
+   "last_seen": "2027-01-02T20:17+09:00",
    "notified": true,
    "product": "ハドウシーカー",
    "reminded": false,
@@ -377,6 +379,15 @@
    "product": "ポケモンカード 30th CELEBRATION BOX",
    "reminded": false,
    "shop": "ビックカメラ AKIBA",
+   "tier": "B"
+  },
+  "60daf36af66b60c6": {
+   "first_seen": "2027-01-02T20:17+09:00",
+   "last_seen": "2027-01-02T20:17+09:00",
+   "notified": false,
+   "product": "拡張パック「ハドウシーカー/ニンジャスピナー」",
+   "reminded": false,
+   "shop": "ポケモンカードラウンジ",
    "tier": "B"
   },
   "60dd8dbb7117d973": {
@@ -426,7 +437,7 @@
   },
   "6e1ac09c4fc84766": {
    "first_seen": "2027-01-01T21:35+09:00",
-   "last_seen": "2027-01-02T11:36+09:00",
+   "last_seen": "2027-01-02T20:17+09:00",
    "notified": true,
    "product": "拡張パック「ハドウシーカー」",
    "reminded": false,
@@ -594,6 +605,15 @@
    "shop": "あみあみ通販",
    "tier": "A"
   },
+  "96243901adfd716d": {
+   "first_seen": "2027-01-02T20:17+09:00",
+   "last_seen": "2027-01-02T20:17+09:00",
+   "notified": false,
+   "product": "30th CELEBRATION BOX",
+   "reminded": false,
+   "shop": "カードラボ 池袋店",
+   "tier": "C"
+  },
   "96f3567fdfa289cf": {
    "first_seen": "2026-12-26T14:39+09:00",
    "last_seen": "2026-12-28T14:59+09:00",
@@ -695,7 +715,7 @@
   },
   "af5f77926a5a0c9b": {
    "first_seen": "2026-12-30T02:52+09:00",
-   "last_seen": "2027-01-02T11:36+09:00",
+   "last_seen": "2027-01-02T20:17+09:00",
    "notified": true,
    "product": "ストームエメラルダ",
    "reminded": false,
@@ -758,7 +778,7 @@
   },
   "b8a4be6cb09ab558": {
    "first_seen": "2027-01-02T11:36+09:00",
-   "last_seen": "2027-01-02T11:36+09:00",
+   "last_seen": "2027-01-02T20:17+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -857,7 +877,7 @@
   },
   "c9efb44e6639d6c8": {
    "first_seen": "2026-12-30T02:52+09:00",
-   "last_seen": "2027-01-02T11:36+09:00",
+   "last_seen": "2027-01-02T20:17+09:00",
    "notified": true,
    "product": "30th CELEBRATION BOX",
    "reminded": false,
@@ -875,7 +895,7 @@
   },
   "cbef142fee26f1a3": {
    "first_seen": "2026-12-24T17:41+09:00",
-   "last_seen": "2027-01-02T11:36+09:00",
+   "last_seen": "2027-01-02T20:17+09:00",
    "notified": true,
    "product": "ロストアビス",
    "reminded": false,
